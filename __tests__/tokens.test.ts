@@ -40,3 +40,7 @@ test('Syne font is imported', () => {
 test('JetBrains Mono font is imported', () => {
   expect(css).toContain('JetBrains+Mono');
 });
+
+test('Inter font is imported', () => {
+  expect(css).toContain('Inter');
+});
