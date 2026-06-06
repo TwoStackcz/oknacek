@@ -11,7 +11,7 @@ export default function ContactPage() {
           <div className="flex flex-col gap-4 font-mono text-sm">
             <div className="flex flex-col gap-1">
               <span className="text-xs text-smudge uppercase tracking-widest">{t('area')}</span>
-              <span className="text-ink">Praha + okolí</span>
+              <span className="text-ink">{t('area')}</span>
             </div>
             <div className="flex flex-col gap-1">
               <span className="text-xs text-smudge uppercase tracking-widest">{t('instagram')}</span>

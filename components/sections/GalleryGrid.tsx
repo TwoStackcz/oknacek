@@ -66,7 +66,7 @@ export function GalleryGrid() {
               className="mt-4 font-mono text-xs text-glass uppercase tracking-widest hover:text-hustle transition-colors"
               onClick={() => setLightbox(null)}
             >
-              ✕ zavřít
+              ✕ {t('close')}
             </button>
           </div>
         </div>

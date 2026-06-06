@@ -2,7 +2,7 @@
 import {useRef} from 'react';
 import {useScroll, useTransform, motion} from 'framer-motion';
 import {useTranslations} from 'next-intl';
-import Link from 'next/link';
+import {Link} from '@/i18n/navigation';
 
 export function Hero() {
   const t = useTranslations('home');

@@ -33,8 +33,9 @@ export function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-4">
       <div className="flex flex-col gap-1">
-        <label className="font-mono text-xs uppercase tracking-widest text-smudge">{t('name')}</label>
+        <label htmlFor="contact-name" className="font-mono text-xs uppercase tracking-widest text-smudge">{t('name')}</label>
         <input
+          id="contact-name"
           type="text"
           required
           value={form.name}
@@ -43,8 +44,9 @@ export function ContactForm() {
         />
       </div>
       <div className="flex flex-col gap-1">
-        <label className="font-mono text-xs uppercase tracking-widest text-smudge">{t('email')}</label>
+        <label htmlFor="contact-email" className="font-mono text-xs uppercase tracking-widest text-smudge">{t('email')}</label>
         <input
+          id="contact-email"
           type="email"
           required
           value={form.email}
@@ -53,8 +55,9 @@ export function ContactForm() {
         />
       </div>
       <div className="flex flex-col gap-1">
-        <label className="font-mono text-xs uppercase tracking-widest text-smudge">{t('message')}</label>
+        <label htmlFor="contact-message" className="font-mono text-xs uppercase tracking-widest text-smudge">{t('message')}</label>
         <textarea
+          id="contact-message"
           required
           rows={5}
           value={form.message}

@@ -34,7 +34,8 @@
     "title": "Results",
     "empty": "Photos coming soon",
     "before": "Before",
-    "after": "After"
+    "after": "After",
+    "close": "Close"
   },
   "book": {
     "title": "Book a slot",

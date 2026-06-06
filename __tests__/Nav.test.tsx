@@ -8,10 +8,7 @@ vi.mock('next-intl', () => ({
 vi.mock('@/i18n/navigation', () => ({
   useRouter: () => ({replace: vi.fn()}),
   usePathname: () => '/',
-}));
-
-vi.mock('next/link', () => ({
-  default: ({children, href}: {children: React.ReactNode; href: string}) =>
+  Link: ({children, href}: {children: React.ReactNode; href: string}) =>
     <a href={href}>{children}</a>,
 }));
 

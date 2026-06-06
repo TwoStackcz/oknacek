@@ -1,13 +1,13 @@
 import {useTranslations} from 'next-intl';
-import Link from 'next/link';
+import {Link} from '@/i18n/navigation';
 
 export function TeaserCards() {
   const t = useTranslations('teasers');
 
   const cards = [
-    {key: 'about' as const, href: '/o-mne'},
-    {key: 'gallery' as const, href: '/galerie'},
-    {key: 'book' as const, href: '/objednat'},
+    {key: 'about' as const, href: '/o-mne' as const},
+    {key: 'gallery' as const, href: '/galerie' as const},
+    {key: 'book' as const, href: '/objednat' as const},
   ];
 
   return (
