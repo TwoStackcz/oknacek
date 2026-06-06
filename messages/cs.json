@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Domů",
+    "about": "O mně",
+    "gallery": "Galerie",
+    "book": "Objednat",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "tagline": "čistím okna od sr*ček",
+    "subtitle": "Praha a okolí · Rámy + sklo + parapety",
+    "cta": "Objednat se"
+  },
+  "guarantee": {
+    "title": "Garance",
+    "body": "Neodcházím, dokud nejste spokojeni. Jinak neplatíte — ale upřímně, to se nikdy nestalo.",
+    "badge": "Moje práce končí ve chvíli, kdy se soused přijde zeptat, kdo vám ta okna dělal."
+  },
+  "teasers": {
+    "about": { "label": "O mně", "desc": "Kdo je Okňáček" },
+    "gallery": { "label": "Galerie", "desc": "Výsledky práce" },
+    "book": { "label": "Objednat", "desc": "Vybrat termín" }
+  },
+  "about": {
+    "title": "Kdo jsem?",
+    "intro": "Ahoj, já jsem Jirka, je mi 19 let a jsem tak trochu blázen do úklidu a pořádku.",
+    "windows": "Myju nejen okna, ale i rámy a parapety — protože co z čistýho skla, když máte špínu okolo.",
+    "sport": "Hraju fotbal a cvičím, a tak mi těžká práce nedělá problém.",
+    "reliable": "Jsem spolehlivej. Přijedu, když slíbím, a dodržím, co řeknu.",
+    "revenue_label": "Obrat ve 19 letech",
+    "revenue_value": "300 000 Kč"
+  },
+  "gallery": {
+    "title": "Výsledky",
+    "empty": "Fotky přibudou",
+    "before": "Před",
+    "after": "Po"
+  },
+  "book": {
+    "title": "Objednat se",
+    "cal_note": "Vyber termín přímo v kalendáři.",
+    "or": "nebo",
+    "whatsapp_cta": "Napiš přes WhatsApp",
+    "pricing_title": "Jak počítám cenu?",
+    "pricing_body": "Cenu počítám až na místě, když vidím okna na vlastní oči — jak velká jsou, jak obtížné bude je umýt a jak moc jsou špinavá. Jen tak mohu dát nejferovjší cenu pro obě strany."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "name": "Jméno",
+    "email": "Email",
+    "message": "Zpráva",
+    "send": "Odeslat",
+    "success": "Zpráva odeslána! Ozvu se co nejdřív.",
+    "error": "Nepodařilo se odeslat. Zkus to znovu.",
+    "area": "Praha a okolí (možné i dál)",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "tagline": "čistím okna od sr*ček",
+    "rights": "Okňáček"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "gallery": "Gallery",
+    "book": "Book",
+    "contact": "Contact"
+  },
+  "home": {
+    "tagline": "I clean windows properly",
+    "subtitle": "Prague & surroundings · Frames + glass + sills",
+    "cta": "Book now"
+  },
+  "guarantee": {
+    "title": "Guarantee",
+    "body": "I don't leave until you're satisfied. No satisfaction, no payment — but honestly, that's never happened.",
+    "badge": "My work is done when your neighbour asks who cleaned your windows."
+  },
+  "teasers": {
+    "about": { "label": "About", "desc": "Who is Okňáček" },
+    "gallery": { "label": "Gallery", "desc": "Work results" },
+    "book": { "label": "Book", "desc": "Pick a slot" }
+  },
+  "about": {
+    "title": "Who am I?",
+    "intro": "Hi, I'm Jirka, 19 years old, and I'm a bit obsessed with cleaning and order.",
+    "windows": "I wash not just glass but also frames and windowsills — what's the point of clean glass with dirty edges?",
+    "sport": "I play football and work out, so heavy physical work is no problem.",
+    "reliable": "I'm reliable. I show up when I say, and do what I promise.",
+    "revenue_label": "Revenue at 19",
+    "revenue_value": "300,000 CZK"
+  },
+  "gallery": {
+    "title": "Results",
+    "empty": "Photos coming soon",
+    "before": "Before",
+    "after": "After"
+  },
+  "book": {
+    "title": "Book a slot",
+    "cal_note": "Pick a time directly in the calendar.",
+    "or": "or",
+    "whatsapp_cta": "Message on WhatsApp",
+    "pricing_title": "How do I price?",
+    "pricing_body": "I calculate the price on-site after seeing the windows in person — their size, difficulty, and how dirty they are. That's the only fair way to price for both sides."
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "success": "Message sent! I'll get back to you soon.",
+    "error": "Failed to send. Please try again.",
+    "area": "Prague & surroundings (further possible)",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "tagline": "cleaning windows properly",
+    "rights": "Okňáček"
+  }
+}
