@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import {useTranslations} from 'next-intl';
-import {useRouter, usePathname} from 'next-intl/navigation';
+import {useRouter, usePathname} from '@/i18n/navigation';
 
 interface NavProps {
   locale: string;

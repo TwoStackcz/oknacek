@@ -5,7 +5,7 @@ vi.mock('next-intl', () => ({
   useTranslations: () => (key: string) => key,
 }));
 
-vi.mock('next-intl/navigation', () => ({
+vi.mock('@/i18n/navigation', () => ({
   useRouter: () => ({replace: vi.fn()}),
   usePathname: () => '/',
 }));
