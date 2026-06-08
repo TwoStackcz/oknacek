@@ -4,10 +4,8 @@ import {HustleProgressBar} from '@/components/ui/HustleProgressBar';
 // Mock framer-motion
 vi.mock('framer-motion', () => ({
   useScroll: () => ({scrollYProgress: {get: () => 0}}),
-  useTransform: (_val: unknown, _from: number[], _to: unknown[]) => 0,
   motion: {
     div: ({children, ...props}: React.HTMLAttributes<HTMLDivElement> & {style?: React.CSSProperties}) => <div {...props}>{children}</div>,
-    span: ({children, ...props}: React.HTMLAttributes<HTMLSpanElement> & {style?: React.CSSProperties}) => <span {...props}>{children}</span>,
   },
 }));
 
@@ -16,7 +14,9 @@ test('renders progress bar with role', () => {
   expect(screen.getByRole('progressbar')).toBeInTheDocument();
 });
 
-test('renders first stage label', () => {
+test('progress bar fixed to top of viewport', () => {
   render(<HustleProgressBar />);
-  expect(screen.getByText('[SCOPE]')).toBeInTheDocument();
+  const bar = screen.getByRole('progressbar');
+  expect(bar).toHaveClass('fixed');
+  expect(bar).toHaveClass('top-0');
 });

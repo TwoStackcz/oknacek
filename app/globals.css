@@ -1,18 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap');
 
 @import "tailwindcss";
 
 @theme {
-  --color-frame:    #383E42;
-  --color-glass:    #FFFFFF;
-  --color-concrete: #F2F2F0;
-  --color-hustle:   #FF6B00;
-  --color-ink:      #1A1A1A;
-  --color-smudge:   #C8C8C8;
+  --color-glass:   #F8FAFC;
+  --color-ink:     #111111;
+  --color-sky:     #38BDF8;
+  --color-hustle:  #FF6B00;
+  --color-mint:    #7CFFCB;
+  --color-yolk:    #FFE45E;
+  --color-bubble:  #FF8FD8;
+  --color-smudge:  #C8C8C8;
 
-  --font-display: 'Syne', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans:    'DM Sans', sans-serif;
   --font-mono:    'JetBrains Mono', monospace;
-  --font-sans:    'Inter', sans-serif;
+
+  --shadow-sticker:   6px 6px 0 0 #111111;
+  --shadow-sticker-sm: 4px 4px 0 0 #111111;
+  --shadow-sticker-lg: 9px 9px 0 0 #111111;
 }
 
 @layer base {
@@ -20,15 +26,85 @@
     background-color: var(--color-glass);
     color: var(--color-ink);
   }
-
-  * {
-    border-radius: 0;
-  }
 }
 
 @layer utilities {
-  .border-hairline {
-    border-width: 1px;
-    border-color: var(--color-frame);
+  /* Chunky outlined card with hard offset shadow — the "sticker" anchor */
+  .sticker-card {
+    background-color: var(--color-glass);
+    border: 2.5px solid var(--color-ink);
+    border-radius: 24px;
+    box-shadow: var(--shadow-sticker);
+  }
+
+  .sticker-card-sm {
+    background-color: var(--color-glass);
+    border: 2.5px solid var(--color-ink);
+    border-radius: 18px;
+    box-shadow: var(--shadow-sticker-sm);
+  }
+
+  /* Rotated label that overlaps neighbouring elements like a slapped-on sticker */
+  .sticker-label {
+    border: 2.5px solid var(--color-ink);
+    border-radius: 999px;
+    box-shadow: var(--shadow-sticker-sm);
+    background-color: var(--color-yolk);
+    transform: rotate(-4deg);
+  }
+
+  .sticker-tilt-r {
+    transform: rotate(3deg);
+  }
+
+  .sticker-tilt-l {
+    transform: rotate(-3deg);
+  }
+
+  /* Primary chunky button */
+  .btn-chunky {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 2.5px solid var(--color-ink);
+    border-radius: 999px;
+    box-shadow: var(--shadow-sticker-sm);
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .btn-chunky:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 0 #111111;
+  }
+
+  .btn-chunky:active {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0 0 #111111;
+  }
+
+  .btn-primary {
+    background-color: var(--color-hustle);
+    color: var(--color-glass);
+  }
+
+  .btn-secondary {
+    background-color: var(--color-glass);
+    color: var(--color-ink);
+  }
+
+  .text-stroke {
+    -webkit-text-stroke: 1.5px var(--color-ink);
+  }
+
+  .label-mono {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
   }
 }

@@ -1,63 +1,133 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About",
-    "gallery": "Gallery",
+    "about": "Jirka",
+    "gallery": "Work",
     "book": "Book",
-    "contact": "Contact"
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu"
   },
   "home": {
-    "tagline": "I clean windows properly",
-    "subtitle": "Prague & surroundings · Frames + glass + sills",
-    "cta": "Book now"
+    "badge": "Prague · 19 y/o · no BS",
+    "headline_1": "I CLEAN WINDOWS",
+    "headline_2": "OF YOUR JUNK.",
+    "subtitle": "I'm Jirka, 19, from Prague. I show up, take a look, give you a straight price — and your windows get their view back.",
+    "cta": "I want clean windows",
+    "cta_secondary": "Show me results",
+    "areas": "Prague & nearby · flats · shopfronts · balconies",
+    "sticker_age": "19 & grinding",
+    "sticker_clean": "no streaks",
+    "sticker_weapon": "weapon vs grime"
+  },
+  "stats": {
+    "praha": {"label": "Prague & nearby", "desc": "I show up"},
+    "rychle": {"label": "Fast", "desc": "no endless back and forth"},
+    "fair": {"label": "Fair play", "desc": "price before work"},
+    "real": {"label": "Real results", "desc": "before / after, no filters"}
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step1_num": "01",
+    "step1_title": "Message me",
+    "step1_desc": "Send your location and when it suits you. WhatsApp or the form.",
+    "step2_num": "02",
+    "step2_title": "I come take a look",
+    "step2_desc": "On site I check the windows, frames, sills and access.",
+    "step3_num": "03",
+    "step3_title": "I tell you the price",
+    "step3_desc": "No fog. You know the number upfront — not after the job.",
+    "step4_num": "04",
+    "step4_title": "If it works for you, I get to it",
+    "step4_desc": "No surprises afterwards. Done, I clean up, I'm out.",
+    "cta_whatsapp": "Message on WhatsApp",
+    "cta_form": "Or use the form"
   },
   "guarantee": {
-    "title": "Guarantee",
-    "body": "I don't leave until you're satisfied. No satisfaction, no payment — but honestly, that's never happened.",
-    "badge": "My work is done when your neighbour asks who cleaned your windows."
+    "badge": "No-BS guarantee",
+    "title": "I don't leave until you're happy.",
+    "body": "Or you don't pay — though honestly, that's never happened. Streaks are for the competition. Pigeons don't stand a chance.",
+    "quote": "My job's done the moment your neighbour comes asking who cleaned your windows."
   },
-  "teasers": {
-    "about": { "label": "About", "desc": "Who is Okňáček" },
-    "gallery": { "label": "Gallery", "desc": "Work results" },
-    "book": { "label": "Book", "desc": "Pick a slot" }
+  "pricing": {
+    "title": "I'll quote you on site.",
+    "subtitle": "Photos can lie. Windows in real life can't.",
+    "body": "Every window's different. Sometimes it's just dust, sometimes pollen, sometimes dried-on rain — sometimes it's a full pigeon boss fight. So I don't pull numbers out of thin air. I show up, take a look myself, and tell you straight.",
+    "sticker_before": "Price before work",
+    "sticker_no_surprise": "No surprises after",
+    "cta": "Message me for a quote",
+    "meter_title": "Mess level meter",
+    "level1": "Dust",
+    "level2": "Pollen",
+    "level3": "Streaks",
+    "level4": "Dried-on rain",
+    "level5": "Pigeon boss fight"
   },
   "about": {
-    "title": "Who am I?",
-    "intro": "Hi, I'm Jirka, 19 years old, and I'm a bit obsessed with cleaning and order.",
-    "windows": "I wash not just glass but also frames and windowsills — what's the point of clean glass with dirty edges?",
-    "sport": "I play football and work out, so heavy physical work is no problem.",
-    "reliable": "I'm reliable. I show up when I say, and do what I promise.",
-    "revenue_label": "Revenue at 19",
-    "revenue_value": "300,000 CZK"
+    "stamp": "19 years old. Prague.",
+    "title": "Who's the guy with the squeegee?",
+    "lead": "I'm Jirka, 19, from Prague. Less talk, more work. I clean windows in flats, balconies, and shopfronts.",
+    "detail": "I'm not a big company. I'm one guy who shows up, takes a look, gives a price and does the job properly. The grosser the window, the more I'm into it.",
+    "point1_num": "01",
+    "point1_title": "Prague & nearby",
+    "point1_desc": "I cover Prague, further by arrangement.",
+    "point2_num": "02",
+    "point2_title": "Price upfront",
+    "point2_desc": "I show up, look, tell you. Never after the job.",
+    "point3_num": "03",
+    "point3_title": "No BS",
+    "point3_desc": "We agree on a time, I show up, I do the work.",
+    "point4_num": "04",
+    "point4_title": "The whole window",
+    "point4_desc": "Frames + glass + sills. Not just a quick wipe of the pane.",
+    "annotation_weapon": "main weapon",
+    "annotation_chill": "chill guy",
+    "closing": "You ring, I show up, I get to work. That's how it goes."
   },
   "gallery": {
-    "title": "Results",
+    "badge": "real results",
+    "title": "FROM THIS TO THIS.",
+    "subtitle": "The best ad is a window you can barely see after it's cleaned. Drag the slider and see for yourself.",
     "empty": "Photos coming soon",
     "before": "Before",
     "after": "After",
     "close": "Close"
   },
   "book": {
-    "title": "Book a slot",
-    "cal_note": "Pick a time directly in the calendar.",
-    "or": "or",
+    "title": "Get a quote",
+    "lead": "I show up, take a look, give you a price. No fog, no waiting around.",
+    "step1": "Message me",
+    "step2": "I come take a look",
+    "step3": "I tell you the price",
+    "step4": "I get to it",
     "whatsapp_cta": "Message on WhatsApp",
-    "pricing_title": "How do I price?",
-    "pricing_body": "I calculate the price on-site after seeing the windows in person — their size, difficulty, and how dirty they are. That's the only fair way to price for both sides."
+    "trust": "I always quote before the work — never after.",
+    "form_label": "or use the form below",
+    "sent": "Message sent! I'll get back to you ASAP.",
+    "placeholder_name": "Name",
+    "placeholder_message": "Location, number of windows, when it suits you...",
+    "submit": "Send"
   },
   "contact": {
-    "title": "Contact",
+    "title": "Got dirty windows?",
+    "sublead": "Message Jirka. You agree on a time, he gives you a price on site, and if it works for you — he gets cleaning. I reply within 24 hours.",
+    "info_area": "Area",
+    "area": "Prague & nearby (further by arrangement)",
+    "instagram_label": "Instagram",
+    "info_phone": "Phone",
+    "info_response": "Response time",
+    "info_response_value": "Within 24 hours",
+    "callout": "No-obligation inquiry. The price is always tailored — depends on size and how dirty things are.",
+    "form_label": "or use the form",
     "name": "Name",
     "email": "Email",
     "message": "Message",
     "send": "Send",
-    "success": "Message sent! I'll get back to you soon.",
-    "error": "Failed to send. Please try again.",
-    "area": "Prague & surroundings (further possible)",
-    "instagram": "Instagram"
+    "success": "Message sent! I'll get back to you ASAP.",
+    "error": "Couldn't send it. Try again."
   },
   "footer": {
-    "tagline": "cleaning windows properly",
+    "tagline": "I clean windows of your junk",
     "rights": "Okňáček"
   }
 }

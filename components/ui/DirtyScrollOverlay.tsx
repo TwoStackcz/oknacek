@@ -1,28 +1,19 @@
 'use client';
 import {useScroll, useTransform, motion} from 'framer-motion';
 
+/** Soft soap-suds tint over the hero area — wipes away as you scroll, like a squeegee pass. */
 export function DirtyScrollOverlay() {
   const {scrollYProgress} = useScroll();
-  const opacity = useTransform(scrollYProgress, [0, 0.8], [0.08, 0]);
+  const opacity = useTransform(scrollYProgress, [0, 0.35], [0.16, 0]);
 
   return (
     <motion.div
-      className="fixed inset-0 pointer-events-none z-40"
-      style={{opacity}}
+      className="fixed inset-x-0 top-0 h-screen pointer-events-none z-30"
+      style={{
+        opacity,
+        background: 'radial-gradient(circle at 30% 20%, rgba(124,255,203,0.5), transparent 55%), radial-gradient(circle at 80% 10%, rgba(56,189,248,0.45), transparent 50%)',
+      }}
       aria-hidden="true"
-    >
-      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-        <filter id="dirt-noise">
-          <feTurbulence
-            type="fractalNoise"
-            baseFrequency="0.65"
-            numOctaves="3"
-            stitchTiles="stitch"
-          />
-          <feColorMatrix type="saturate" values="0" />
-        </filter>
-        <rect width="100%" height="100%" filter="url(#dirt-noise)" opacity="0.5" />
-      </svg>
-    </motion.div>
+    />
   );
 }

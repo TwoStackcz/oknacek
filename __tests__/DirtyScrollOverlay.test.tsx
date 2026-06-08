@@ -3,17 +3,18 @@ import {DirtyScrollOverlay} from '@/components/ui/DirtyScrollOverlay';
 
 vi.mock('framer-motion', () => ({
   useScroll: () => ({scrollYProgress: {get: () => 0}}),
-  useTransform: (_val: unknown, _from: number[], _to: number[]) => 0.08,
+  useTransform: (_val: unknown, _from: number[], _to: number[]) => 0.16,
   motion: {
     div: ({children, style, ...props}: React.HTMLAttributes<HTMLDivElement> & {style?: React.CSSProperties}) =>
       <div {...props} style={style}>{children}</div>,
   },
 }));
 
-test('renders SVG with noise filter', () => {
+test('renders a soap-tint overlay layer', () => {
   const {container} = render(<DirtyScrollOverlay />);
-  expect(container.querySelector('svg')).toBeInTheDocument();
-  expect(container.querySelector('feTurbulence')).toBeInTheDocument();
+  const overlay = container.firstChild as HTMLElement;
+  expect(overlay).toBeInTheDocument();
+  expect(overlay.style.background).toContain('radial-gradient');
 });
 
 test('has aria-hidden', () => {

@@ -26,9 +26,11 @@ export default async function LocaleLayout({
     <NextIntlClientProvider messages={messages}>
       <HustleProgressBar />
       <DirtyScrollOverlay />
-      <Nav locale={locale} />
-      <main>{children}</main>
-      <Footer />
+      <div className="flex flex-col min-h-screen">
+        <Nav locale={locale} />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </div>
     </NextIntlClientProvider>
   );
 }
