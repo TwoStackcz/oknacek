@@ -55,7 +55,7 @@ export function PricingSection() {
           transition={{duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1]}}
         >
           <Image
-            src="/illustrations/pigeon-villain.png"
+            src="/illustrations/pigeon-villain.svg"
             alt=""
             width={64}
             height={64}

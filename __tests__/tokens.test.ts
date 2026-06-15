@@ -5,12 +5,21 @@ const css = readFileSync(join(process.cwd(), 'app/globals.css'), 'utf-8');
 
 test('design token --color-glass is defined', () => {
   expect(css).toContain('--color-glass');
-  expect(css).toContain('#F8FAFC');
+  expect(css).toContain('#FAFAF7');
+});
+
+test('design token --color-paper is defined', () => {
+  expect(css).toContain('--color-paper');
 });
 
 test('design token --color-ink is defined', () => {
   expect(css).toContain('--color-ink');
   expect(css).toContain('#111111');
+});
+
+test('design token --color-brand is defined', () => {
+  expect(css).toContain('--color-brand');
+  expect(css).toContain('#1E6FD9');
 });
 
 test('design token --color-hustle is defined', () => {
@@ -38,12 +47,12 @@ test('design token --color-bubble is defined', () => {
   expect(css).toContain('#FF8FD8');
 });
 
-test('Space Grotesk font is imported', () => {
-  expect(css).toContain('Space+Grotesk');
+test('Bebas Neue font is imported', () => {
+  expect(css).toContain('Bebas+Neue');
 });
 
-test('DM Sans font is imported', () => {
-  expect(css).toContain('DM+Sans');
+test('Source Sans 3 font is imported', () => {
+  expect(css).toContain('Source+Sans+3');
 });
 
 test('JetBrains Mono font is imported', () => {
@@ -56,4 +65,8 @@ test('sticker-card utility is defined', () => {
 
 test('btn-chunky utility is defined', () => {
   expect(css).toContain('.btn-chunky');
+});
+
+test('reel-caption utility is defined', () => {
+  expect(css).toContain('.reel-caption');
 });

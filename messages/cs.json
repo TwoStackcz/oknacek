@@ -9,28 +9,68 @@
     "menu": "Menu"
   },
   "home": {
-    "badge": "Praha · 19 let · bez keců",
-    "headline_1": "ČISTÍM OKNA",
-    "headline_2": "OD SR*ČEK.",
-    "subtitle": "Jsem Jirka, 19, Praha. Přijedu, kouknu, řeknu cenu na rovinu a tvoje okna dostanou zpátky výhled.",
+    "badge": "Praha · 19 let",
+    "social_proof": "6 300+ sledujících · 113 příspěvků",
+    "headline_1": "Čistím okna",
+    "headline_2": "od sr*ček.",
+    "subtitle": "Jsem Jirka. Myju vše skleněné v Praze a okolí — bez keců, s cenou dopředu a s výsledkem, co uvidíš hned.",
+    "bio_line1": "Myju vše skleněné · Praha a okolí (možné i dál)",
+    "bio_line2": "V 19 letech za cestou k 300 000 Kč v obratu — a po cestě čistím okna pořádně",
     "cta": "Chci čistý okna",
-    "cta_secondary": "Ukaž výsledky",
-    "areas": "Praha a okolí · byty · výlohy · balkony",
+    "cta_secondary": "Objednat se",
+    "cta_instagram": "Sleduj @oknacek",
+    "areas": "Byty · balkony · výlohy · rodinné domy",
     "sticker_age": "19 & makám",
     "sticker_clean": "bez šmouh",
-    "sticker_weapon": "zbraň proti sr*čkám"
+    "sticker_weapon": "zbraň proti bordelu",
+    "reel_badge": "REEL",
+    "reel_caption": "z maturity rovnou na okna",
+    "hero_image_alt": "Jirka při mytí oken — náhled ve stylu Instagram reelu"
+  },
+  "highlights": {
+    "label": "Kam dál — jako story highlights",
+    "work": "Makáníčko",
+    "celebrity": "Celebrity",
+    "questions": "Otázky",
+    "about": "O mně",
+    "book": "Objednej se"
+  },
+  "hustle": {
+    "badge": "Cesta k 300k",
+    "title": "V devatenácti za cestou k třem stům.",
+    "body": "Na Instagramu to sdílím otevřeně — makání, výsledky, faily i cash. Okna jsou pořád hlavní produkt. Reels jsou bonus, ne náhrada práce.",
+    "cta": "Sleduj cestu na IG",
+    "meter_label": "Cíl obratu",
+    "goal_amount": "300 000 Kč",
+    "meter_note": "Ukazatel je ilustrace cesty z profilu — ne fakturační report. Reálný progress sleduj u @oknacek.",
+    "stat_age": "19",
+    "stat_age_label": "let",
+    "stat_followers": "6,3k",
+    "stat_followers_label": "sledujících",
+    "stat_posts": "113",
+    "stat_posts_label": "příspěvků"
+  },
+  "reels": {
+    "badge": "Z feedu",
+    "title": "Takhle to zní na @oknacek",
+    "subtitle": "Meme tón, reálná práce. Když tě baví reels, uvidíš tam i before/after a cestu k cíli. Tady si rovnou objednáš.",
+    "caption1": "z maturity",
+    "caption2": "aniž bych věděl",
+    "caption3": "lhal jsem vám",
+    "caption4": "čumí p*del 🍑"
   },
   "stats": {
-    "praha": {"label": "Praha a okolí", "desc": "dojezd bez řečí"},
-    "rychle": {"label": "Rychle", "desc": "domluva bez keců"},
-    "fair": {"label": "Fair play", "desc": "cena před prací"},
-    "real": {"label": "Real výsledky", "desc": "před / po nekecá"}
+    "section_label": "Co dostaneš — bez marketingový omáčky",
+    "glass": {"label": "Vše skleněné", "desc": "okna, výlohy, balkony, rámy i parapety"},
+    "praha": {"label": "Praha a okolí", "desc": "dojezd bez zbytečných keců"},
+    "fair": {"label": "Cena předem", "desc": "na místě řeknu, ne až potom"},
+    "social": {"label": "6 300+ lidí", "desc": "sleduje práci na @oknacek"}
   },
   "howItWorks": {
     "title": "Jak to probíhá?",
     "step1_num": "01",
     "step1_title": "Napiš mi",
-    "step1_desc": "Pošli lokalitu a kdy se ti to hodí. WhatsApp nebo formulář.",
+    "step1_desc": "WhatsApp, Instagram nebo formulář. Pošli lokalitu a kdy se ti to hodí.",
     "step2_num": "02",
     "step2_title": "Přijedu se podívat",
     "step2_desc": "Na místě zkontroluju okna, rámy, parapety a přístup.",
@@ -39,7 +79,7 @@
     "step3_desc": "Bez mlhy. Předem víš, kolik zaplatíš. Ne až po práci.",
     "step4_num": "04",
     "step4_title": "Když sedí, jdu na to",
-    "step4_desc": "Žádné překvapení po práci. Hotovo, uklidím po sobě, jdu.",
+    "step4_desc": "Hotovo, uklidím po sobě, jdu. Soused se pak ptá, kdo to dělal.",
     "cta_whatsapp": "Napiš přes WhatsApp",
     "cta_form": "Nebo formulář"
   },
@@ -52,7 +92,7 @@
   "pricing": {
     "title": "Cenu řeknu až na místě.",
     "subtitle": "Fotka někdy kecá. Okno naživo ne.",
-    "body": "Každý okno je jiný. Někde je jen prach, někde pyl, někde zaschlej déšť a někde rovnou holubí bossfight. Proto nestřílím cenu z klobouku — přijedu, kouknu osobně a řeknu na rovinu.",
+    "body": "Každé okno je jiné. Někde je jen prach, někde pyl, někde zaschlej déšť a někde rovnou holubí bossfight. Proto nestřílím cenu z klobouku — přijedu, kouknu osobně a řeknu na rovinu.",
     "sticker_before": "Cena před prací",
     "sticker_no_surprise": "Žádný překvápko potom",
     "cta": "Napiš, přijedu nacenit",
@@ -67,7 +107,7 @@
     "stamp": "19 let. Praha.",
     "title": "Kdo je ten týpek se stěrkou?",
     "lead": "Jsem Jirka, 19, z Prahy. Místo keců radši makám. Čistím okna po bytech, balkonech i výlohách.",
-    "detail": "Nejsem velká firma. Jsem jeden týpek, co přijede, koukne, řekne cenu a udělá práci pořádně. Když je okno fakt humus, baví mě to ještě víc.",
+    "detail": "Nejsem velká firma. Jsem jeden týpek, co přijede, koukne, řekne cenu a udělá práci pořádně. Na Instagramu to sdílím bez filtru — včetně cesty k 300 000 Kč v obratu.",
     "point1_num": "01",
     "point1_title": "Praha a okolí",
     "point1_desc": "Dojezd po Praze, po domluvě i dál.",
@@ -127,7 +167,11 @@
     "error": "Nepodařilo se odeslat. Zkus to znovu."
   },
   "footer": {
-    "tagline": "čistím okna od sr*ček",
-    "rights": "Okňáček"
+    "tagline": "čistím okna od sr*ček — myju vše skleněné",
+    "rights": "Okňáček",
+    "area": "Praha a okolí · možné i dál",
+    "instagram": "Instagram @oknacek",
+    "whatsapp": "WhatsApp",
+    "book": "Objednat se"
   }
 }

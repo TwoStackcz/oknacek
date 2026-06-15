@@ -14,7 +14,7 @@ test('renders a soap-tint overlay layer', () => {
   const {container} = render(<DirtyScrollOverlay />);
   const overlay = container.firstChild as HTMLElement;
   expect(overlay).toBeInTheDocument();
-  expect(overlay.style.background).toContain('radial-gradient');
+  expect(overlay.className).toContain('bg-sky/20');
 });
 
 test('has aria-hidden', () => {

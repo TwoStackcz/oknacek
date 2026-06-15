@@ -1,85 +1,104 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
 
 @import "tailwindcss";
 
 @theme {
-  --color-glass:   #F8FAFC;
+  --color-paper:   #F3F0E8;
+  --color-glass:   #FAFAF7;
   --color-ink:     #111111;
-  --color-sky:     #38BDF8;
+  --color-night:   #121820;
+  --color-brand:   #1E6FD9;
   --color-hustle:  #FF6B00;
+  --color-sky:     #38BDF8;
   --color-mint:    #7CFFCB;
   --color-yolk:    #FFE45E;
   --color-bubble:  #FF8FD8;
-  --color-smudge:  #C8C8C8;
+  --color-smudge:  #8A8578;
 
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-sans:    'DM Sans', sans-serif;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-sans:    'Source Sans 3', sans-serif;
   --font-mono:    'JetBrains Mono', monospace;
 
-  --shadow-sticker:   6px 6px 0 0 #111111;
-  --shadow-sticker-sm: 4px 4px 0 0 #111111;
-  --shadow-sticker-lg: 9px 9px 0 0 #111111;
+  --shadow-sticker:   5px 5px 0 0 #111111;
+  --shadow-sticker-sm: 3px 3px 0 0 #111111;
+  --shadow-sticker-lg: 8px 8px 0 0 #111111;
 }
 
 @layer base {
   html {
-    background-color: var(--color-glass);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(17, 17, 17, 0.035) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+
+  ::selection {
+    background-color: var(--color-yolk);
     color: var(--color-ink);
   }
 }
 
 @layer utilities {
-  /* Chunky outlined card with hard offset shadow — the "sticker" anchor */
   .sticker-card {
     background-color: var(--color-glass);
-    border: 2.5px solid var(--color-ink);
-    border-radius: 24px;
+    border: 2px solid var(--color-ink);
+    border-radius: 18px;
     box-shadow: var(--shadow-sticker);
   }
 
   .sticker-card-sm {
     background-color: var(--color-glass);
-    border: 2.5px solid var(--color-ink);
-    border-radius: 18px;
+    border: 2px solid var(--color-ink);
+    border-radius: 14px;
     box-shadow: var(--shadow-sticker-sm);
   }
 
-  /* Rotated label that overlaps neighbouring elements like a slapped-on sticker */
-  .sticker-label {
-    border: 2.5px solid var(--color-ink);
-    border-radius: 999px;
+  /* Stamp tag — not a pill badge */
+  .stamp-tag {
+    display: inline-block;
+    border: 2px solid var(--color-ink);
+    border-radius: 10px;
     box-shadow: var(--shadow-sticker-sm);
     background-color: var(--color-yolk);
-    transform: rotate(-4deg);
+    transform: rotate(-2deg);
+  }
+
+  .sticker-label {
+    border: 2px solid var(--color-ink);
+    border-radius: 10px;
+    box-shadow: var(--shadow-sticker-sm);
+    background-color: var(--color-yolk);
+    transform: rotate(-2deg);
   }
 
   .sticker-tilt-r {
-    transform: rotate(3deg);
+    transform: rotate(2deg);
   }
 
   .sticker-tilt-l {
-    transform: rotate(-3deg);
+    transform: rotate(-2deg);
   }
 
-  /* Primary chunky button */
   .btn-chunky {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    border: 2.5px solid var(--color-ink);
-    border-radius: 999px;
+    border: 2px solid var(--color-ink);
+    border-radius: 12px;
     box-shadow: var(--shadow-sticker-sm);
     font-family: var(--font-display);
-    font-weight: 700;
+    font-weight: 400;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
-    letter-spacing: 0.02em;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
 
   .btn-chunky:hover {
     transform: translate(-2px, -2px);
-    box-shadow: 7px 7px 0 0 #111111;
+    box-shadow: 6px 6px 0 0 #111111;
   }
 
   .btn-chunky:active {
@@ -97,14 +116,44 @@
     color: var(--color-ink);
   }
 
-  .text-stroke {
-    -webkit-text-stroke: 1.5px var(--color-ink);
+  .btn-brand {
+    background-color: var(--color-brand);
+    color: var(--color-glass);
   }
 
   .label-mono {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.18em;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
+  }
+
+  /* Instagram reel caption bar */
+  .reel-caption {
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+    letter-spacing: 0.03em;
+    line-height: 1.05;
+    text-transform: uppercase;
+    text-shadow:
+      0 0 12px rgba(0, 0, 0, 0.55),
+      2px 2px 0 rgba(0, 0, 0, 0.85);
+  }
+
+  .section-night {
+    background-color: var(--color-night);
+    color: var(--color-glass);
+  }
+
+  .story-ring {
+    background: linear-gradient(135deg, var(--color-hustle), var(--color-brand), var(--color-mint));
+    padding: 3px;
+    border-radius: 999px;
+  }
+
+  .story-ring-inner {
+    background-color: var(--color-paper);
+    border-radius: 999px;
+    padding: 3px;
   }
 }

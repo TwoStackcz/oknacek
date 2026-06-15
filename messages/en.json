@@ -9,28 +9,68 @@
     "menu": "Menu"
   },
   "home": {
-    "badge": "Prague · 19 y/o · no BS",
-    "headline_1": "I CLEAN WINDOWS",
-    "headline_2": "OF YOUR JUNK.",
-    "subtitle": "I'm Jirka, 19, from Prague. I show up, take a look, give you a straight price — and your windows get their view back.",
+    "badge": "Prague · 19 y/o",
+    "social_proof": "6,300+ followers · 113 posts",
+    "headline_1": "I clean windows",
+    "headline_2": "of your junk.",
+    "subtitle": "I'm Jirka. I wash everything glass in Prague and nearby — no BS, price upfront, results you see right away.",
+    "bio_line1": "I wash everything glass · Prague & nearby (further by arrangement)",
+    "bio_line2": "At 19, on the road to 300,000 CZK turnover — and cleaning windows properly along the way",
     "cta": "I want clean windows",
-    "cta_secondary": "Show me results",
-    "areas": "Prague & nearby · flats · shopfronts · balconies",
+    "cta_secondary": "Book a visit",
+    "cta_instagram": "Follow @oknacek",
+    "areas": "Flats · balconies · shopfronts · houses",
     "sticker_age": "19 & grinding",
     "sticker_clean": "no streaks",
-    "sticker_weapon": "weapon vs grime"
+    "sticker_weapon": "weapon vs grime",
+    "reel_badge": "REEL",
+    "reel_caption": "from graduation straight to windows",
+    "hero_image_alt": "Jirka cleaning windows — Instagram reel-style preview"
+  },
+  "highlights": {
+    "label": "Where next — like story highlights",
+    "work": "The grind",
+    "celebrity": "Celebrity",
+    "questions": "Questions",
+    "about": "About me",
+    "book": "Book now"
+  },
+  "hustle": {
+    "badge": "Road to 300k",
+    "title": "At nineteen, on the way to three hundred grand.",
+    "body": "On Instagram I share it openly — the work, the wins, the fails, the cash. Windows are still the main product. Reels are a bonus, not a substitute for the job.",
+    "cta": "Follow the journey on IG",
+    "meter_label": "Turnover goal",
+    "goal_amount": "300,000 CZK",
+    "meter_note": "The bar is an illustration of the profile storyline — not a billing report. Track real progress at @oknacek.",
+    "stat_age": "19",
+    "stat_age_label": "years old",
+    "stat_followers": "6.3k",
+    "stat_followers_label": "followers",
+    "stat_posts": "113",
+    "stat_posts_label": "posts"
+  },
+  "reels": {
+    "badge": "From the feed",
+    "title": "This is how @oknacek sounds",
+    "subtitle": "Meme tone, real work. If you like the reels, you'll see before/after and the hustle goal there too. Book here when you're ready.",
+    "caption1": "from graduation",
+    "caption2": "without knowing",
+    "caption3": "I lied to you",
+    "caption4": "looking at the ass 🍑"
   },
   "stats": {
-    "praha": {"label": "Prague & nearby", "desc": "I show up"},
-    "rychle": {"label": "Fast", "desc": "no endless back and forth"},
-    "fair": {"label": "Fair play", "desc": "price before work"},
-    "real": {"label": "Real results", "desc": "before / after, no filters"}
+    "section_label": "What you get — without marketing fluff",
+    "glass": {"label": "All things glass", "desc": "windows, shopfronts, balconies, frames & sills"},
+    "praha": {"label": "Prague & nearby", "desc": "I show up, no endless back-and-forth"},
+    "fair": {"label": "Price upfront", "desc": "I quote on site, not after"},
+    "social": {"label": "6,300+ people", "desc": "follow the work at @oknacek"}
   },
   "howItWorks": {
     "title": "How it works",
     "step1_num": "01",
     "step1_title": "Message me",
-    "step1_desc": "Send your location and when it suits you. WhatsApp or the form.",
+    "step1_desc": "WhatsApp, Instagram, or the form. Send your location and when it suits you.",
     "step2_num": "02",
     "step2_title": "I come take a look",
     "step2_desc": "On site I check the windows, frames, sills and access.",
@@ -39,7 +79,7 @@
     "step3_desc": "No fog. You know the number upfront — not after the job.",
     "step4_num": "04",
     "step4_title": "If it works for you, I get to it",
-    "step4_desc": "No surprises afterwards. Done, I clean up, I'm out.",
+    "step4_desc": "Done, I clean up, I'm out. Then the neighbour asks who did your windows.",
     "cta_whatsapp": "Message on WhatsApp",
     "cta_form": "Or use the form"
   },
@@ -67,7 +107,7 @@
     "stamp": "19 years old. Prague.",
     "title": "Who's the guy with the squeegee?",
     "lead": "I'm Jirka, 19, from Prague. Less talk, more work. I clean windows in flats, balconies, and shopfronts.",
-    "detail": "I'm not a big company. I'm one guy who shows up, takes a look, gives a price and does the job properly. The grosser the window, the more I'm into it.",
+    "detail": "I'm not a big company. I'm one guy who shows up, takes a look, gives a price and does the job properly. On Instagram I share it unfiltered — including the road to 300,000 CZK in turnover.",
     "point1_num": "01",
     "point1_title": "Prague & nearby",
     "point1_desc": "I cover Prague, further by arrangement.",
@@ -127,7 +167,11 @@
     "error": "Couldn't send it. Try again."
   },
   "footer": {
-    "tagline": "I clean windows of your junk",
-    "rights": "Okňáček"
+    "tagline": "I clean windows of your junk — I wash everything glass",
+    "rights": "Okňáček",
+    "area": "Prague & nearby · further by arrangement",
+    "instagram": "Instagram @oknacek",
+    "whatsapp": "WhatsApp",
+    "book": "Book a visit"
   }
 }
